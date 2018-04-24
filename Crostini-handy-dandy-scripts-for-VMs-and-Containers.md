@@ -8,11 +8,11 @@
 ----
 ## Part 1 (for VMs) - In your Termina shell session -
     
-1. Sign-in to your account then open a crosh session using:
+#### 1. Sign-in to your account then open a crosh session using:
 
   <kbd>ctrl</kbd>+<kbd>alt</kbd>+<kbd>t</kbd>
 
-2. Get into your Termina shell named *'dev'* or whatever you named it:
+#### 2. Get into your Termina shell named *'dev'* or whatever you named it:
 
   `vmc start dev` 
 
@@ -24,7 +24,7 @@ Then change directories to the '`lxd_conf`' folder:
 
   `cd /mnt/stateful/lxd_conf`
 
-3. The enter this: 
+#### 3. The enter this: 
 
   `curl -L http://bit.ly/2qOm9FR -o lxd-conf.bin.tar.gz`
 
@@ -32,7 +32,7 @@ Then change directories to the '`lxd_conf`' folder:
 
 That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
     
-4. Then enter this to extract it and place it in `/mnt/stateful/lxd_conf/bin`: 
+#### 4. Then enter this to extract it and place it in `/mnt/stateful/lxd_conf/bin`: 
 
   `tar -xvaf lxd-conf.bin.tar.gz`
 
@@ -53,7 +53,7 @@ Here's a list of the files you should now have in '`bin/`'
         -rwxr-xr-x 1 denny denny 2.1K Apr 22 16:57 transfer.sh
 ```
  
-5. Now in your Termina session run this:
+#### 5. Now in your Termina session run this:
 
   `.   /mnt/stateful/lxd_conf/bin/lxc.bashrc`
 
@@ -73,17 +73,17 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
 ----
 ## Part 2 (for Containers) - In your Linux container shell, like stretch, etc. -
     
-1. Get into your Linux container shell like *'stretch'* or whatever you named it:
+#### 1. Get into your Linux container shell like *'stretch'* or whatever you named it:
 
   `run_container.sh --container_name=stretch --shell --user=<username>`
     
 Substitute the *container_name* and *\<username\>* to match your situation.
 
-2. Then make sure you're in your `$HOME` directory
+#### 2. Then make sure you're in your `$HOME` directory
     
   `cd`
     
-3. Then enter this: 
+#### 3. Then enter this: 
 
   `sudo apt-get install curl wget`   
 
@@ -97,11 +97,11 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
 That will download the tar gzip file to your `$HOME` folder.
     
-4. Then enter this to extract it and place it in '`$HOME/bin`': 
+#### 4. Then enter this to extract it and place it in '`$HOME/bin`': 
 
   `tar -xvaf lxd-conf.bin.tar.gz`
     
-5. Now in your Linux shell session run this:
+#### 5. Now in your Linux shell session run this:
 
   `cp ./bin/.bash*    .`   
   `.    ./.bashrc`
