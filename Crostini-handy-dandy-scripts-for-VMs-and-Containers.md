@@ -34,7 +34,7 @@ That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
     
 #### 4. Then enter this to extract it and place it in `/mnt/stateful/lxd_conf/bin`: 
 
-  `gzip -d   lxd-conf.bin.tar.gz`
+  `gzip -d   lxd-conf.bin.tar.gz`   
   `tar -xvaf lxd-conf.bin.tar -C $LXD_CONF`
 
 Here's a list of the files you should now have in '`bin/`'
@@ -100,7 +100,7 @@ That will download the tar gzip file to your `$HOME` folder.
     
 #### 4. Then enter this to extract it and place it in '`~/bin`': 
 
-  `gzip -d   lxd-conf.bin.tar.gz`
+  `gzip -d   lxd-conf.bin.tar.gz`    
   `tar -xvaf lxd-conf.bin.tar -C ~/`
     
 #### 5. Now in your Linux shell session run this:
