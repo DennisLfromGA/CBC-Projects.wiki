@@ -1,4 +1,4 @@
-## Welcome to the CBC-Projects wiki!
+## Chromebook: Things of interest
 
 #### 1. [Keyboard combos to go...](https://github.com/DennisLfromGA/CBC-Projects/wiki/Keyboard-combos-to-go...)
 
