@@ -1,4 +1,7 @@
 #### If you like you can check out some scripts I wrote for termina and containers.
+
+> scripts source are in: [scripts](https://github.com/DennisLfromGA/CBC-Projects/tree/crostini/scripts)
+
 *Here's how to do it ...* 
 
 ----
