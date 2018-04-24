@@ -34,7 +34,8 @@ That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
     
 #### 4. Then enter this to extract it and place it in `/mnt/stateful/lxd_conf/bin`: 
 
-  `tar -xvaf lxd-conf.bin.tar.gz`
+  `gzip -d   lxd-conf.bin.tar.gz`
+  `tar -xvaf lxd-conf.bin.tar -C $LXD_CONF`
 
 Here's a list of the files you should now have in '`bin/`'
 ```    
@@ -55,7 +56,7 @@ Here's a list of the files you should now have in '`bin/`'
  
 #### 5. Now in your Termina session run this:
 
-  `.   /mnt/stateful/lxd_conf/bin/lxc.bashrc`
+  `.   $LXD_CONF/bin/lxc.bashrc`
 
 That will setup your environment and give you some aliases & stuff to make things a little easier.
 To see what aliases are defined just run:
@@ -97,13 +98,14 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
 That will download the tar gzip file to your `$HOME` folder.
     
-#### 4. Then enter this to extract it and place it in '`$HOME/bin`': 
+#### 4. Then enter this to extract it and place it in '`~/bin`': 
 
-  `tar -xvaf lxd-conf.bin.tar.gz`
+  `gzip -d   lxd-conf.bin.tar.gz`
+  `tar -xvaf lxd-conf.bin.tar -C ~/`
     
 #### 5. Now in your Linux shell session run this:
 
-  `cp ./bin/.bash*    .`   
+  `cp ~/bin/.bash*    .`   
   `.    ./.bashrc`
 
 That will setup your environment and give you some aliases & stuff to make things a little easier.
@@ -112,4 +114,6 @@ See above for viewing your aliases, etc.
     
 
 ----
-~Denny
+~Denny   
+----
+**P.S.** If you'd like any aliases added or anything you'd like to add to the `.bashrc`, etc. please let me know.
