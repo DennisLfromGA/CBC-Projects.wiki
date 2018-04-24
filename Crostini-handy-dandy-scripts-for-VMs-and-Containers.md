@@ -3,6 +3,7 @@
 > scripts source are in: [scripts](https://github.com/DennisLfromGA/CBC-Projects/tree/crostini/scripts)
 
 *Here's how to do it ...* 
+( And like @Jim says: _Please read **all** the words ..._ ;-)
 
 ----
 ## Part 1 (for VMs) - In your Termina shell session -
