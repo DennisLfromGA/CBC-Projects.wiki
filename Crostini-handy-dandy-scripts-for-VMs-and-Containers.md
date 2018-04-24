@@ -22,7 +22,7 @@ Then change directories to the '`lxd_conf`' folder:
 
 3. The enter this: 
 
-  `curl -JO https://transfer.sh/11lhwV/lxd-conf.bin.tar.gz`
+  `curl -L http://bit.ly/2qOm9FR -o lxd-conf.bin.tar.gz`
 
 ( If the link doesn't work let me know and I'll generate a new one. )
 
@@ -63,8 +63,9 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
   `alf lxc`
         
 **Important:** *Each time you start your Termina session you will need to run Step 5 again.*
-
-
+   
+   
+   
 ----
 ## Part 2 (for Containers) - In your Linux container shell, like stretch, etc. -
     
@@ -72,7 +73,7 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
 
   `run_container.sh --container_name=stretch --shell --user=<username>`
     
-Substitute the *container_name* and *<username>* to match your situation.
+Substitute the *container_name* and *\<username\>* to match your situation.
 
 2. Then make sure you're in your `$HOME` directory
     
@@ -81,7 +82,12 @@ Substitute the *container_name* and *<username>* to match your situation.
 3. The enter this: 
 
   `sudo apt-get install curl wget`   
-  `curl -JO https://transfer.sh/11lhwV/lxd-conf.bin.tar.gz`
+
+  `curl -L http://bit.ly/2qOm9FR -o lxd-conf.bin.tar.gz`   
+
+\- or if 'curl' isn't found -   
+
+  `wget -q http://bit.ly/2qOm9FR -O lxd-conf.bin.tar.gz`   
 
 ( If the link doesn't work let me know and I'll generate a new one. )
 
