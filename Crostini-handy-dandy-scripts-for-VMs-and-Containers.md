@@ -82,13 +82,13 @@ Substitute the *container_name* and *\<username\>* to match your situation.
     
   `cd`
     
-3. The enter this: 
+3. Then enter this: 
 
   `sudo apt-get install curl wget`   
 
   `curl -L http://bit.ly/2qOm9FR -o lxd-conf.bin.tar.gz`   
 
-\- or if 'curl' isn't found -   
+\- or if 'curl' can't be found -   
 
   `wget -q http://bit.ly/2qOm9FR -O lxd-conf.bin.tar.gz`   
 
