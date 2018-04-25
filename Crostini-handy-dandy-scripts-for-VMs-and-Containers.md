@@ -20,15 +20,13 @@
  
   `vsh dev`
 
-Then change directories to the '`lxd_conf`' folder:
+Then change directories to the '`/mnt/stateful/lxd_conf`' folder:
 
-  `cd /mnt/stateful/lxd_conf`
+  `cd $LXD_CONF`
 
-#### 3. The enter this: 
+#### 3. Then enter this: 
 
   `curl -L http://bit.ly/2qOm9FR -o lxd-conf.bin.tar.gz`
-
-( If the link doesn't work let me know and I'll generate a new one. )
 
 That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
     
@@ -37,7 +35,7 @@ That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
   `gzip -d   lxd-conf.bin.tar.gz`   
   `tar -xvaf lxd-conf.bin.tar -C $LXD_CONF`
 
-Here's a list of the files you should now have in '`bin/`'
+Here's a list of the files you should now have in '`/mnt/stateful/lxd_conf/bin/`'
 ```    
 ls -la bin/
 total 352K
@@ -58,19 +56,18 @@ drwx--x---. 8 chronos chronos-access  12K Apr 25 10:00 ..
  
 #### 5. Now in your Termina session run this:
 
-  `.   $LXD_CONF/bin/lxc.bashrc`
+  `source $LXD_CONF/bin/lxc.bashrc`
 
 That will setup your environment and give you some aliases & stuff to make things a little easier.
 To see what aliases are defined just run:
 
   `al`
         
-You can see shortcuts for a lot of often used commands, if you forget or want to look for those with 'lxc' just run this:
+You can see shortcuts for a lot of often used commands, if you forget or want to look for those with 'lxc' for example just run this:
 
   `alf lxc`
         
-**Important:** *Each time you start your Termina session you will need to run Step 5 again.*
-   
+**Important:** *Each time you start your Termina session you will need to run __Step 5__ again.*
    
    
 ----
@@ -96,8 +93,6 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
   `wget -q http://bit.ly/2qOm9FR -O lxd-conf.bin.tar.gz`   
 
-( If the link doesn't work let me know and I'll generate a new one. )
-
 That will download the tar gzip file to your `$HOME` folder.
     
 #### 4. Then enter this to extract it and place it in '`~/bin`': 
@@ -107,8 +102,8 @@ That will download the tar gzip file to your `$HOME` folder.
     
 #### 5. Now in your Linux shell session run this:
 
-  `cp ~/bin/.bash*    .`   
-  `.    ./.bashrc`
+  `cp ~/bin/.bash* ~/bin/.profile   ~/`   
+  `source ~/.profile`   
 
 That will setup your environment and give you some aliases & stuff to make things a little easier.
         
