@@ -39,19 +39,21 @@ That will download the tar gzip file to '`/mnt/stateful/lxd_conf`'
 
 Here's a list of the files you should now have in '`bin/`'
 ```    
-    ls -la bin/
-        total 276K
-        drwxr-xr-x 1 denny denny  200 Apr 22 16:57 .
-        drwxr-xr-x 1 denny denny  484 Apr 22 17:34 ..
-        -rw-r--r-- 1 denny denny 3.5K Apr 22 15:08 .bash_aliases
-        -rw-r--r-- 1 denny denny 2.4K Apr 22 15:13 .bashrc
-        -rw-r--r-- 1 denny denny 2.2K Apr 22 15:08 .lxc.bash_aliases
-        -rw-r--r-- 1 denny denny 2.6K Apr 22 15:33 lxc.bashrc
-        -rw-r--r-- 1 denny denny  464 Apr 22 16:13 .lxc.termina_aliases
-        -rwxr-xr-x 1 denny denny  387 Apr 22 15:08 mywanip
-        -rwxr-xr-x 1 denny denny  20K Apr 22 15:08 name
-        -rwxr-xr-x 1 denny denny 226K Apr 22 15:08 screenfetch
-        -rwxr-xr-x 1 denny denny 2.1K Apr 22 16:57 transfer.sh
+ls -la bin/
+total 352K
+drwxr-xr-x. 2 chronos chronos        4.0K Apr 25 00:12 .
+drwx--x---. 8 chronos chronos-access  12K Apr 25 10:00 ..
+-rw-r--r--. 1 chronos chronos        3.7K Apr 24 23:29 .bash_aliases
+-rw-r--r--. 1 chronos chronos         388 Apr 24 23:29 .bash_profile
+-rw-r--r--. 1 chronos chronos        3.2K Apr 24 23:29 .bashrc
+-rw-r--r--. 1 chronos chronos        2.5K Apr 24 23:29 .lxc.bash_aliases
+-rw-r--r--. 1 chronos chronos        2.9K Apr 24 23:29 lxc.bashrc
+-rw-r--r--. 1 chronos chronos         841 Apr 24 23:29 .lxc.termina_aliases
+-rwxr-xr-x. 1 chronos chronos         655 Apr 24 23:29 mywanip
+-rwxr-xr-x. 1 chronos chronos         20K Apr 24 23:29 name
+-rw-r--r--. 1 chronos chronos        1.1K Apr 24 23:29 .profile
+-rwxr-xr-x. 1 chronos chronos        226K Apr 24 23:29 screenfetch
+-rwxr-xr-x. 1 chronos chronos        2.4K Apr 24 23:29 transfer.sh
 ```
  
 #### 5. Now in your Termina session run this:
