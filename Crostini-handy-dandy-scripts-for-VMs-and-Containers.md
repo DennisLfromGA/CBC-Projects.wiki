@@ -1,5 +1,5 @@
 #### If you like you can check out some scripts I wrote for termina and containers.
-*Please note though, it mainly just provides some aliases for the full commands so it may not be beneficial to many.*
+**Disclaimer:** *These scripts mainly just provides some aliases for the full commands so it may not be beneficial to many.*
 
 > scripts source are in: [scripts](https://github.com/DennisLfromGA/CBC-Projects/tree/crostini/scripts)
 
