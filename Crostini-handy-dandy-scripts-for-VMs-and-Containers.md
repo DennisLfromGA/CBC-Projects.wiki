@@ -82,7 +82,7 @@ See above for viewing your aliases, etc.
     
 ----
 ## Appendix 
-#### Individual files & links if you can't or would rather not unzip & untar the packaged lxd-conf.bin.tar.gz file -
+#### Individual files & links if you can't or would rather not use the self-extractor file -
 
 ##### For your termina vm like 'termina':   
 - `curl -L http://bit.ly/2HKxAYJ -o  lxc.bashrc`   
