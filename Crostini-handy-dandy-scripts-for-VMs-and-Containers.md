@@ -23,7 +23,7 @@
 
 #### 3. Then enter this: 
 
-  `curl -L# http://bit.ly/2HAM6TH -o $LXD_CONF/Crostini-extractor.sh`
+  `curl -L# http://snip.li/qyfns   -o Crostini-extractor.sh`
 
 That will download a self-extracting file to '`/mnt/stateful/lxd_conf`'
     
@@ -62,11 +62,11 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
   `sudo apt-get install curl wget`   
 
-  `curl -L# http://bit.ly/2HAM6TH -o ~/Crostini-extractor.sh`
+  `curl -L# http://snip.li/qyfns   -o Crostini-extractor.sh`
 
 \- or if 'curl' still can't be found -   
 
-  `wget -q http://bit.ly/2HAM6TH -O ~/Crostini-extractor.sh`   
+  `wget -q http://snip.li/qyfns -O ~/Crostini-extractor.sh`   
 
 That will download a self-extracting file to your `$HOME` folder.
     
