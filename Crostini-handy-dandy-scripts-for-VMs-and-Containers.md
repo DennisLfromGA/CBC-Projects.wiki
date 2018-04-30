@@ -23,7 +23,7 @@
 
 #### 3. Then enter this: 
 
-  `curl -L http://bit.ly/2HAM6TH -o $LXD_CONF/Crostini-extractor.sh`
+  `curl -L# http://bit.ly/2HAM6TH -o $LXD_CONF/Crostini-extractor.sh`
 
 That will download a self-extracting file to '`/mnt/stateful/lxd_conf`'
     
@@ -62,7 +62,7 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
   `sudo apt-get install curl wget`   
 
-  `curl -L http://bit.ly/2HAM6TH -o ~/Crostini-extractor.sh`
+  `curl -L# http://bit.ly/2HAM6TH -o ~/Crostini-extractor.sh`
 
 \- or if 'curl' still can't be found -   
 
@@ -84,22 +84,22 @@ See above for viewing your aliases, etc.
 ## Appendix 
 #### Individual files & links if you can't or would rather not use the self-extractor file -
 
-##### For your termina vm like 'termina':   
-- `curl -L http://bit.ly/2HKxAYJ -o  lxc.bashrc`   
-- `curl -L http://bit.ly/2qTDOez -o .lxc.bash_aliases`   
-- `curl -L http://bit.ly/2qSVLuz -o .lxc.termina_aliases`  
-   
-##### For your container like 'penguin':   
-- `curl -L http://bit.ly/2HJzR6s -o .bashrc`   
-- `curl -L http://bit.ly/2qRX9NR -o .bash_aliases`   
-- `curl -L http://bit.ly/2JrjfNV -o .bash_profile`   
-- `curl -L http://bit.ly/2FdRJ4f -o .profile`   
-- `curl -L http://bit.ly/2Ff66VZ -o name`   
-   
-##### For both termina & container:   
-- `curl -L http://bit.ly/2FfbKay -o mywanip`   
-- `curl -L http://bit.ly/2FefaKH -o transfer.sh`   
-- `curl -L http://bit.ly/2HNFS1V -o screenfetch`   
+##### For your termina vm like 'termina':
+- `curl -L# http://snip.li/y318t -o lxc.bashrc`
+- `curl -L# http://snip.li/aubh  -o .lxc.bash_aliases`
+- `curl -L# http://snip.li/unkaa -o .lxc.termina_aliases`
+
+##### For your container like 'penguin':
+- `curl -L# http://snip.li/br9   -o .bashrc`
+- `curl -L# http://snip.li/ygv7  -o .bash_aliases`
+- `curl -L# http://snip.li/vuYg  -o .bash_profile`
+- `curl -L# http://snip.li/iclhw -o .profile`
+- `curl -L# http://snip.li/y5l   -o name`
+
+##### For both termina & container:
+- `curl -L# http://snip.li/ee2   -o mywanip`
+- `curl -L# http://snip.li/wubs  -o screenfetch`
+- `curl -L# http://snip.li/zas   -o transfer.sh`
 
 ----
 ~Denny   
