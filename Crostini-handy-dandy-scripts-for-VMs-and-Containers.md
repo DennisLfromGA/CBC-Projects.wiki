@@ -48,7 +48,7 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
 ----
 ## Part 2 (for Containers) - In your Linux container shell, like penguin, stretch, etc. -
     
-#### 1. Get into your Linux container shell like *'stretch'* or whatever you named it:
+#### 1. Get into your Linux container shell like *'penguin'*, *'stretch'* or whatever you named it:
 
   `run_container.sh --container_name=penguin --shell --user=<username>`
     
