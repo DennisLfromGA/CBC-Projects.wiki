@@ -23,7 +23,7 @@
 
 #### 3. Then enter this: 
 
-  `curl -L# http://snip.li/qyfns   -o Crostini-extractor.sh`
+  `curl -L# http://snip.li/qyfns   -o $LXD_CONF/Crostini-extractor.sh`
 
 That will download a self-extracting file to '`/mnt/stateful/lxd_conf`'
     
