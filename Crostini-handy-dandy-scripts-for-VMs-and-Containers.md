@@ -1,7 +1,7 @@
 #### If you like you can check out some scripts I wrote for Crostini: termina and containers.
 **Disclaimer:** *These scripts mainly just provides some aliases to the full commands so it may not be beneficial to many.*
 
-> scripts source are in: [scripts](https://github.com/DennisLfromGA/CBC-Projects/tree/crostini/scripts)
+> scripts source are in: [scripts](https://github.com/DennisLfromGA/CBC-Projects/tree/crostini/installer/Crostini/bin)
 
 *Here's how to do it ...* 
 ( And like @Jim says: _Please read **all** the words ..._ ;-)
