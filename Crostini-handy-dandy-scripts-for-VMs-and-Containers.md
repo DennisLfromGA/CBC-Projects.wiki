@@ -21,17 +21,11 @@
  
   `vsh termina`
 
-#### 3. Then enter this: 
+#### 3. Then enter this to *download, extract and install* the files to '`/mnt/stateful/lxd_conf`': 
 
-  `curl -L# http://snip.li/qyfns   -o $LXD_CONF/Crostini-extractor.sh`
-
-That will download a self-extracting file to '`/mnt/stateful/lxd_conf`'
+   `curl -Ls http://snip.li/qyfns -o $LXD_CONF/Crostini-extractor.sh && sh $LXD_CONF/Crostini-extractor.sh`
     
-#### 4. Then enter this to extract *and install* the files: 
-
-  `sh $LXD_CONF/Crostini-extractor.sh`   
- 
-#### 5. Your Termina session is now installed *and setup*.
+#### 4. Your Termina session is now installed *and setup*.
 
 Your environment now has some aliases & stuff to make things a little easier.
 To see what aliases are defined just run:
@@ -42,7 +36,7 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
 
   `alf lxc`
         
-**Important:** *Each time you start your Termina session you will need to run __Step 4__ again.*
+**Important:** *Each time you start your Termina session you will need to run __Step 3__ again.*
    
    
 ----
@@ -54,27 +48,17 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
     
 Substitute the *container_name* and *\<username\>* to match your situation.
 
-#### 2. Then make sure you're in your `$HOME` directory
+#### 2. Then make sure you're in your `$HOME` directory and 'curl' & 'wget' are installed:
     
   `cd`
+
+  `sudo apt install curl wget -y` 
     
-#### 3. Then enter this: 
+#### 3. Then enter this to *download, extract and install* the files to your '`$HOME`' folder:
 
-  `sudo apt-get install curl wget`   
+  `curl -Ls http://snip.li/qyfns -o Crostini-extractor.sh && sh Crostini-extractor.sh`
 
-  `curl -L# http://snip.li/qyfns   -o Crostini-extractor.sh`
-
-\- or if 'curl' still can't be found -   
-
-  `wget -q http://snip.li/qyfns -O ~/Crostini-extractor.sh`   
-
-That will download a self-extracting file to your `$HOME` folder.
-    
-#### 4. Then enter this to extract *and install* the files: 
-
-  `sh ~/Crostini-extractor.sh`   
-
-#### 5. Your Linux session is now installed *and setup*.
+#### 4. Your Linux session is now installed *and setup*.
 
 Your environment now has some aliases & stuff to make things a little easier.
         
