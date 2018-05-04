@@ -27,6 +27,8 @@
     
 #### 4. Your Termina session is now installed *and setup*.
 
+After following the instructions to 'source' your files with: `source /mnt/stateful/lxd_conf/bin/lxc.bashrc`   
+
 Your environment now has some aliases & stuff to make things a little easier.
 To see what aliases are defined just run:
 
@@ -57,6 +59,8 @@ Substitute the *container_name* and *\<username\>* to match your situation.
   `curl -Ls http://snip.li/qyfns -o /tmp/Crostini-extractor.sh && sh /tmp/Crostini-extractor.sh`
 
 #### 4. Your Linux session is now installed *and setup*.
+
+After following the instructions to 'source' your files with: `source ~/bin/lxc.bashrc`   
 
 Your environment now has some aliases & stuff to make things a little easier.
         
