@@ -60,7 +60,7 @@ Substitute the *container_name* and *\<username\>* to match your situation.
 
 #### 4. Your Linux session is now installed *and setup*.
 
-After following the instructions to 'source' your files with: `source ~/bin/lxc.bashrc`   
+After following the instructions to 'source' your files with: `source ~/.profile`   
 
 Your environment now has some aliases & stuff to make things a little easier.
         
