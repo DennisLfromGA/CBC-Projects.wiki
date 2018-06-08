@@ -16,6 +16,8 @@
   - <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**/**</kbd>  
 - High Contrast toggle:
   - <kbd>**ctrl**</kbd>+<kbd>**search/launcher**</kbd>+<kbd>**h**</kbd>  
+- Suspend mode:
+  - <kbd>**shift**</kbd>+<kbd>**search/launcher**</kbd>+<kbd>**L**</kbd>  
 - ChromeVox toggle:
   - <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**z**</kbd>  
 - Open a crosh session:
