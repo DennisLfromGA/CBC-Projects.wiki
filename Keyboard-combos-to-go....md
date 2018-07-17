@@ -6,10 +6,9 @@
 -----
 #### '*Important/Often used*' CrOS key-combos:
 
-- Report an issue (lowercase for purists ;-)):
-  - <kbd>**alt**</kbd>+<kbd>**shift**</kbd>+<kbd>**i**</kbd>  
-- Report an issue (uppercase):
-  - <kbd>**alt**</kbd>+<kbd>**shift**</kbd>+<kbd>**I**</kbd>  
+- Report an issue:  
+  - (lowercase for purists ;-)): <kbd>**alt**</kbd>+<kbd>**shift**</kbd>+<kbd>**i**</kbd>  
+  - (uppercase): <kbd>**alt**</kbd>+<kbd>**shift**</kbd>+<kbd>**I**</kbd>  
 - Help Menu:
   - <kbd>**ctrl**</kbd>+<kbd>**/**</kbd>  
 - Keyboard Overlay:
@@ -39,12 +38,22 @@
 - *Undo* paste selected:
   - <kbd>**ctrl**</kbd>+<kbd>**z**</kbd>  
 - Developer Tools panel toggle:
-  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**i**</kbd>  
+  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**I**</kbd>  
 - DOM Inspector toggle:
-  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**j**</kbd>  
+  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**J**</kbd>  
 - Bookmarks bar toggle:
-  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**b**</kbd>  
-- Multiple Users:
+  - <kbd>**ctrl**</kbd>+<kbd>**shift**</kbd>+<kbd>**B**</kbd>  
+- Toggle touchpad/touchscreen on/off:
+  - Navigate to: `chrome://flags/#ash-debug-shortcuts`   
+    and **enable** the flag, then click on 'RESTART NOW' at the bottom of that page, then -  
+  - Toggle the touchpad off/on with: <kbd>**search/launcher**</kbd>+<kbd>**shift**</kbd>+<kbd>**P**</kbd>
+   and 
+  - Toggle the touchscreen off/on with: <kbd>**search/launcher**</kbd>+<kbd>**shift**</kbd>+<kbd>**T**</kbd>  
+
+  _**WARNING**_ - **Use of this feature may cause unwary users to think their touchpad or touchscreen is   
+   defective. There are no status indicators to tell you that you have turned the touch device off!**
+
+ - Multiple Users:
   - Next user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**period**</kbd>  
   - Previous user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**comma**</kbd>  
 - Check for updates at chrome://settings/help:
