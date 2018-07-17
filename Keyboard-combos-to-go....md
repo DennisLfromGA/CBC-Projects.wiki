@@ -50,8 +50,8 @@
    and 
   - Toggle the touchscreen off/on with: <kbd>**search/launcher**</kbd>+<kbd>**shift**</kbd>+<kbd>**T**</kbd>  
 
-  _**WARNING**_ - **Use of this feature may cause unwary users to think their touchpad or touchscreen is   
-   defective. There are no status indicators to tell you that you have turned the touch device off!**
+  _**WARNING**_ - **Use of this feature may cause unwary users to think their touchpad or touchscreen is  defective.  
+   There are no status indicators to tell you that you have turned the touch device off!**
 
  - Multiple Users:
   - Next user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**period**</kbd>  
