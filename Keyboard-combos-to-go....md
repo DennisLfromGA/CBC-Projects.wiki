@@ -52,12 +52,14 @@
 
   _**WARNING**_ - **Use of this feature may cause unwary users to think their touchpad or touchscreen is  defective.  
    There are no status indicators to tell you that you have turned the touch device off!**
-
- - Multiple Users:
+- Multiple Users:
   - Next user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**period**</kbd>  
   - Previous user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**comma**</kbd>  
 - Check for updates at chrome://settings/help:
   - <kbd>**CHECK FOR UPDATES**</kbd>  
+- Request 'Recovery Mode':
+  - When powered off: <kbd>**esc**</kbd>+<kbd>**refresh**</kbd>+<kbd>**power**</kbd>  
+
 -----
 ##### *If you need more just ask...*
 
