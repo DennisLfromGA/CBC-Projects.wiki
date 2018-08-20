@@ -53,9 +53,9 @@
   _**WARNING**_ - **Use of this feature may cause unwary users to think their touchpad or touchscreen is  defective.  
    There are no status indicators to tell you that you have turned the touch device off!**
 - 'Developer mode' boot options at the 'scary boot screen':
-  - Boot CrOS press: <kbd>**ctrl**</kbd>+<kbd>**d**</kbd> 
-  - Boot USB drive press: <kbd>**ctrl**</kbd>+<kbd>**u**</kbd> 
-  - Boot Legacy OS press: <kbd>**ctrl**</kbd>+<kbd>**l**</kbd> 
+  - Boot CrOS press: <kbd>**ctrl**</kbd>+<kbd>**d**</kbd>
+  - Boot USB drive press: <kbd>**ctrl**</kbd>+<kbd>**u**</kbd>  (prerequisite: `sudo crossystem dev_boot_usb=1`) 
+  - Boot Legacy OS press: <kbd>**ctrl**</kbd>+<kbd>**l**</kbd> (prerequisite: `sudo crossystem dev_boot_legacy=1`)  
 - Multiple Users:
   - Next user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**period**</kbd>  
   - Previous user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**comma**</kbd>  
