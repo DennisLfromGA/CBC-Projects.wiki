@@ -54,8 +54,8 @@
    There are no status indicators to tell you that you have turned the touch device off!**
 - 'Developer mode' boot options at the 'scary boot screen':
   - Boot CrOS press: <kbd>**ctrl**</kbd>+<kbd>**d**</kbd> 
-  - Boot Legacy OS press: <kbd>**ctrl**</kbd>+<kbd>**u**</kbd> 
-  - Boot Other OS press: <kbd>**ctrl**</kbd>+<kbd>**l**</kbd> 
+  - Boot USB drive press: <kbd>**ctrl**</kbd>+<kbd>**u**</kbd> 
+  - Boot Legacy OS press: <kbd>**ctrl**</kbd>+<kbd>**l**</kbd> 
 - Multiple Users:
   - Next user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**period**</kbd>  
   - Previous user: <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**comma**</kbd>  
