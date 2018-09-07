@@ -32,8 +32,8 @@ The following list of devices are expected to receive Crostini soon based on rec
  
 Codename/Boardname  |Model/Brandname
 :---|:---
-coral/nasher|Dell Chromebook 11 5190
-coral/nasher 360|Dell Chromebook 11 2-in-1 5190
+nasher/coral|Dell Chromebook 11 5190
+nasher 360/coral|Dell Chromebook 11 2-in-1 5190
 -----
 ## Unsupported Devices According to Google
 Codename/Boardname  |Model/Brandname
