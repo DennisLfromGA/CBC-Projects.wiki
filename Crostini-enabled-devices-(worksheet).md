@@ -10,7 +10,9 @@ Because of this, **the below list is reactionary** and crowd sourced based on in
 You can always follow the getting started guide and see if your device will allow you to enable Crostini since you very well could be the first person to try it out. **If you are reading this and the below list is inaccurate, please take the time to edit and update this page**.
 
 -----
-## Known Working Devices
+## Known Working Devices   
+(Boardnames shown as 'Supported Now' on [the 'official' document](https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Supported-Now)).   
+
 Codename/Boardname  |Model/Brand Name
 :---|:---
 bob|ASUS Chromebook Flip C101PA
