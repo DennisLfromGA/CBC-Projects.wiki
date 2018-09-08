@@ -3,15 +3,15 @@
 -----
 ## Help keep this list updated
 
-Currently the [official documentation](https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Supported-Now) only lists Crostini support for the 2017 Google Pixelbook (eve). However, Crostini is known to work on additional devices thanks to discoveries made by /r/Crostini users. 
+Currently the [official documentation](https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Supported-Now) lists Crostini support for those devices listed below. However, Crostini is known to work on additional devices thanks to discoveries made by /r/Crostini users. 
 
-Because of this, **the below list is reactionary** and crowd sourced based on individual discoveries, new announcements,  and/or code commits being made. **New devices may be supported but not yet reflected on this page** especially if a [new release was recently published](https://chromereleases.googleblog.com/search/label/Chrome%20OS).    
+Because of this, **the below list is reactionary** and crowd sourced based on individual discoveries, new announcements,  and/or code commits being made. **New devices may be supported but not yet reflected on this page** especially if a [new release was recently published](https://chromereleases.googleblog.com/search/label/Chrome%20OS). With all that in mind, **if you are reading this and the below list is inaccurate, please take the time to edit and update this page or let the mods know**.
 
-You can always follow the getting started guide and see if your device will allow you to enable Crostini since you very well could be the first person to try it out. **If you are reading this and the below list is inaccurate, please take the time to edit and update this page**.
+You can always follow the getting started guide and see if your device will allow you to enable Crostini since you very well could be the first person to try it out.  
 
 -----
 ## Known Working Devices   
-(Boardnames shown as 'Supported Now' on [the 'official' document](https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Supported-Now)).   
+(Boardnames shown as 'Supported Now' on [official documentation](https://chromium.googlesource.com/chromiumos/docs/+/master/containers_and_vms.md#Supported-Now)).   
 
 Codename/Boardname  |Model/Brand Name
 :---|:---
