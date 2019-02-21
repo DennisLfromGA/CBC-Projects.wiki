@@ -24,7 +24,7 @@ You do that by accessing a shell session as follows:
 Please refer to the page below for more details:
 - [Chromium OS -> Acer C7 Chromebook](https://www.chromium.org/a/chromium.org/dev/chromium-os/developer-information-for-chrome-os-devices/acer-c7-chromebook)
 
-Now that you have enabled Developer mode you can proceed to install & set up Neverware CloudReady.   
+Now that you have enabled Developer mode and have enabled booting an external OS you can proceed to install & set up Neverware CloudReady.   
 As a precaution, I would first make a Chrome OS recovery stick for your device in case things go awry or you want to return to Chrome OS and verified boot mode.
 
 If you haven't yet, grab the 64-bit [Free Home Edition of CloudReady](https://www.neverware.com/freedownload) from here: ([link](https://www.neverware.com/freedownload)).   
