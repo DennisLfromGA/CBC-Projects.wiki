@@ -1,6 +1,6 @@
-#### The below instructions are for the Acer C710 (parrot) but may be adapted to other Chromebooks
+#### The below instructions are for the Acer C710 (parrot) but may be adapted to other Chromebooks.
 ------
-#### NOTE: Chromebooks require the use of Developer mode since the CloudReady image is not recognized as a legit Chrome OS image, therefore you have to boot it as an external OS.
+#### NOTE: Chromebooks require the use of Developer mode since the CloudReady image is not recognized as a legit/signed Chrome OS image, therefore you have to boot it as an external OS.
 ------
 
 To enable Developer mode you first have to put your Chromebook into recovery mode, when powered down:
