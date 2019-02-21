@@ -1,5 +1,7 @@
 #### The below instructions are for the Acer C710 (parrot) but may be adapted to other Chromebooks
 ------
+#### NOTE: Chromebooks require the use of Developer mode since the CloudReady image is not recognized as a legit Chrome OS image, therefore you have to boot it as an external OS.
+------
 
 To enable Developer mode you first have to put your Chromebook into recovery mode: 
 - Press and **hold down** the <kbd>**Esc**</kbd> and <kbd>**Refresh**</kbd> keys and then **tap** the <kbd>**Power**</kbd> button.
@@ -7,8 +9,7 @@ To enable Developer mode you first have to put your Chromebook into recovery mod
 Then press '<kbd>**Ctrl**</kbd>+<kbd>**D**</kbd>' at the recovery screen, please see this site for more detail -
 - [How to Enable Developer Mode on Your Chromebook](https://www.howtogeek.com/210817/how-to-enable-developer-mode-on-your-chromebook/)
 
-I would *highly recommend* you skip/ignore the part to 'Enable Bonus Debugging Features', it's more trouble than it's worth.  
-Besides, each of the Debugging Features can be implemented individually after set up.
+I would *highly recommend* you skip/ignore the part to 'Enable Bonus Debugging Features' in the above article, it's more trouble than it's worth. Besides, each of the Debugging Features can be implemented individually after set up.
 
 Note that *each* time you power up now you will get the '[scary boot screen]()', you can wait ~30 seconds or press '<kbd>**Ctrl**</kbd>+<kbd>**D**</kbd>' to log in immediately.
 
@@ -43,6 +44,8 @@ It may take a few minutes but it should present you with the initial set up and 
 - Once there click on the clock in the taskbar menu and when that pops up select 'Install CloudReady'.
 
 Once that's done successfully it will just shut off. Power on, press '<kbd>**Ctrl**</kbd>+<kbd>**D**</kbd>' at the scary boot screen and now CloudReady will bring you to the initial setup and sign-in screens again - this time it's booting from local storage.
+
+------
 
 That's it - told you it's a bit of a hassle. ;-)
 
