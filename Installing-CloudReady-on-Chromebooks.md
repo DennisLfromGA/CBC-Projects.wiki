@@ -27,7 +27,7 @@ Please refer to the page below for more details:
 Now that you have enabled Developer mode and have enabled booting an external OS you can proceed to install & set up Neverware CloudReady.   
 As a precaution, I would first make a Chrome OS recovery stick for your device in case things go awry or you want to return to Chrome OS and verified boot mode.
 
-If you haven't yet, grab the 64-bit [Free Home Edition of CloudReady](https://www.neverware.com/freedownload) from here: ([link](https://www.neverware.com/freedownload)).   
+If you haven't yet, grab the [Free Home Edition of CloudReady (64-bit)](https://www.neverware.com/freedownload) from here: ([link](https://www.neverware.com/freedownload)).   
 Next, follow the steps to create a recovery image with CloudReady shown here:
 - [MANUAL STEPS IN CHROME OS](https://guide.neverware.com/build-installer/working-chromebook/#download-cloudready)
 
