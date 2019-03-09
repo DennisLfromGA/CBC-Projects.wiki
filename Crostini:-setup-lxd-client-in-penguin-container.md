@@ -32,7 +32,7 @@
 #### Make it the default remote so all LXD commands go to it by default -
 - `lxc remote add chromeos [HOSTIP]`
 (use the password [some-password] used for lxc config...)
-- `lxc remote set default chromeos`
+- `lxc remote set-default chromeos`
 
 #### All done...
 
