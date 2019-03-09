@@ -1,6 +1,6 @@
 #### crouton key-combos:
 
-- CroS/Crouton in/out:
+- CrOS/Crouton in/out:
   - <kbd>**ctrl**</kbd>+<kbd>**alt**</kbd>+<kbd>**shift**</kbd>+<kbd>**forward/back**</kbd>  
 
 -----
