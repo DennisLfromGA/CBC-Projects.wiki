@@ -42,11 +42,15 @@ You can see shortcuts for a lot of often used commands, if you forget or want to
    
    
 ----
-## Part 2 (for Containers) - In your Linux container shell, like penguin, stretch, etc. -
+## Part 2 (for Containers) - In your Linux container shell, like penguin, xenial, etc. -
     
-#### 1. Get into your Linux container shell like *'penguin'*, *'stretch'* or whatever you named it:
+#### 1. Get into your Linux container shell like *'penguin'*, *'xenial'* or whatever you named it:
 
-  `run_container.sh --container_name=penguin --shell --user=<username>`
+  Launch the **Terminal app** for the default penguin container.
+
+\- or use the command-line way for xenial, penguin, etc. -
+
+  `run_container.sh --container_name=xenial --shell --user=<username>`
     
 Substitute the *container_name* and *\<username\>* to match your situation.
 
