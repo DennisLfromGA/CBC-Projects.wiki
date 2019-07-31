@@ -23,7 +23,7 @@
 
 #### 3. Then enter this to *download, extract and install* the files to '`/mnt/stateful/lxd_conf`': 
 
-   `curl -Ls http://snip.li/qyfns -o $LXD_CONF/Crostini-extractor.sh && sh $LXD_CONF/Crostini-extractor.sh`
+   `curl -Ls http://bit.ly/2HAM6TH -o $LXD_CONF/Crostini-extractor.sh && sh $LXD_CONF/Crostini-extractor.sh`
     
 #### 4. Your Termina session is now installed *and setup*.
 
@@ -60,7 +60,7 @@ Substitute the *container_name* and *\<username\>* to match your situation.
     
 #### 3. Then enter this to *download, extract and install* the files to your '`$HOME`' folder:
 
-  `curl -Ls http://snip.li/qyfns -o /tmp/Crostini-extractor.sh && sh /tmp/Crostini-extractor.sh`
+  `curl -Ls http://bit.ly/2HAM6TH -o /tmp/Crostini-extractor.sh && sh /tmp/Crostini-extractor.sh`
 
 #### 4. Your Linux session is now installed *and setup*.
 
