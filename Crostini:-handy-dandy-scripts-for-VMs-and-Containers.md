@@ -72,24 +72,25 @@ See above for viewing your aliases, etc.
     
 ----
 ## Appendix 
-#### Individual files & links if you can't or would rather not use the self-extractor file -
+#### ~~Individual files & links if you can't or would rather not use the self-extractor file~~ -
+**UPDATE**: Sorry, _**all**_ of the 'snip.li' links stopped working. :-(
 
 ##### For your termina vm like 'termina':
-- `curl -L# http://snip.li/y318t -o lxc.bashrc`
-- `curl -L# http://snip.li/aubh  -o .lxc.bash_aliases`
-- `curl -L# http://snip.li/unkaa -o .lxc.termina_aliases`
+- ~~`curl -L# http://snip.li/y318t -o lxc.bashrc`~~
+- ~~`curl -L# http://snip.li/aubh  -o .lxc.bash_aliases`~~
+- ~~`curl -L# http://snip.li/unkaa -o .lxc.termina_aliases`~~
 
 ##### For your container like 'penguin':
-- `curl -L# http://snip.li/br9   -o .bashrc`
-- `curl -L# http://snip.li/ygv7  -o .bash_aliases`
-- `curl -L# http://snip.li/vuYg  -o .bash_profile`
-- `curl -L# http://snip.li/iclhw -o .profile`
-- `curl -L# http://snip.li/y5l   -o name`
+- ~~`curl -L# http://snip.li/br9   -o .bashrc`~~
+- ~~`curl -L# http://snip.li/ygv7  -o .bash_aliases`~~
+- ~~`curl -L# http://snip.li/vuYg  -o .bash_profile`~~
+- ~~`curl -L# http://snip.li/iclhw -o .profile`~~
+- ~~`curl -L# http://snip.li/y5l   -o name`~~
 
 ##### For both termina & container:
-- `curl -L# http://snip.li/ee2   -o mywanip`
-- `curl -L# http://snip.li/wubs  -o screenfetch`
-- `curl -L# http://snip.li/zas   -o transfer.sh`
+- ~~`curl -L# http://snip.li/ee2   -o mywanip`~~
+- ~~`curl -L# http://snip.li/wubs  -o screenfetch`~~
+- ~~`curl -L# http://snip.li/zas   -o transfer.sh`~~
 
 ----
 ~Denny   
