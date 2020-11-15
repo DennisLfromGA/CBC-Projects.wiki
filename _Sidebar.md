@@ -1,1 +1,1 @@
-[Click page number above to expand]
+[^ Click page number to expand ^]
