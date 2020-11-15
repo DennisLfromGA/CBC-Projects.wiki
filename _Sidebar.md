@@ -1,1 +1,1 @@
-[^ Click Pages to expand ^]
+^^ Click Pages to expand ^^
